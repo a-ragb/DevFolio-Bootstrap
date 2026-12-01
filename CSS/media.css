@@ -1,0 +1,125 @@
+@media screen and (min-width: 768px) and (max-width: 991px) {
+    /*? ===========> Header Section Start <=========== */
+    .home-section .home-content h1 {
+        font-size: 72px;
+        line-height: 86.4px;
+        font-weight: 600;
+        margin-bottom: 24px;
+    }
+
+    .home-section .home-content p::after {
+        font-size: 40px;
+        line-height: 60px;
+        font-weight: 600;
+    }
+    /*? ===========> Header Section End <=========== */
+
+    /*^ ===========> About Section Start <=========== */
+    .about-section .all-about-content {
+        padding: 64px 48px;
+    }
+    /*^ ===========> About Section End <=========== */
+}
+
+@media screen and (min-width: 992px) {
+    /*^ ===========> Navbar Section Start <=========== */
+    .navbar-expand-lg .bg-white {
+        --bs-bg-opacity: 0;
+    }
+
+    .navbar-expand-lg .offcanvas {
+        flex-grow: 0;
+    }
+
+    .navbar-expand-lg .overflow-y-auto {
+        overflow-y: visible !important;
+    }
+
+    .navbar-expand-lg .navbar-nav .nav-link.active {
+        --bs-navbar-active-color: white;
+    }
+
+    .navbar-expand-lg .navbar-nav .nav-item > .nav-link {
+        color: white;
+        position: relative;
+        padding-inline: 0;
+    }
+
+    .navbar-expand-lg .navbar-nav .nav-item > .nav-link:hover {
+        color: white;
+    }
+
+    .navbar-expand-lg .navbar-nav .nav-item > .nav-link::after {
+        content: "";
+        position: absolute;
+        width: 0;
+        height: 2px;
+        bottom: 0;
+        left: 0;
+        background-color: #fff;
+        transition: all 0.3s ease-in-out 0s;
+    }
+    .navbar-expand-lg .navbar-nav .nav-item > .nav-link:hover::after,
+    .navbar-expand-lg .navbar-nav .nav-item > .nav-link.active::after,
+    .navbar-expand-lg .navbar-nav .nav-item > .nav-link.show::after {
+        width: 80%;
+    }
+
+    .navbar-expand-lg .navbar-nav .dropdown-menu {
+        padding: 10px 0;
+    }
+
+    .navbar-expand-lg .navbar-nav > .dropdown:hover > .dropdown-menu {
+        display: block;
+    }
+
+    .navbar-expand-lg .navbar-nav .dropdown-menu .dropdown-item {
+        padding: 10px 20px;
+    }
+    /*^ ===========> Navbar Section End <=========== */
+
+    /*? ===========> Header Section Start <=========== */
+    .home-section {
+        background-attachment: fixed;
+    }
+    .home-section .home-content h1 {
+        font-size: 72px;
+        line-height: 86.4px;
+        font-weight: 600;
+        margin-bottom: 24px;
+    }
+
+    .home-section .home-content p::after {
+        font-size: 40px;
+        line-height: 60px;
+        font-weight: 600;
+    }
+    /*? ===========> Header Section End <=========== */
+
+    /*^ ===========> About Section Start <=========== */
+    .about-section .all-about-content {
+        padding: 64px 48px;
+    }
+    /*^ ===========> About Section End <=========== */
+
+    /*^ ===========> Counter Section Start <=========== */
+    .counter-section {
+        background-attachment: fixed;
+    }
+    /*^ ===========> Counter Section End <=========== */
+
+    /*^ ===========> Slider Section Start <=========== */
+    .slider-section {
+        background-attachment: fixed;
+    }
+    /*^ ===========> Slider Section End <=========== */
+
+    /*^ ===========> Contact Section Start <=========== */
+    .contact-section {
+        background-attachment: fixed;
+    }
+    .contact-section .contact-conetnt {
+        padding: 48px;
+    }
+    /*^ ===========> Contact Section End <=========== */
+}

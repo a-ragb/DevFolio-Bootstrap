@@ -1,0 +1,904 @@
+/*! ===========> Global Classes <=========== */
+* {
+    scroll-behavior: smooth;
+    scroll-padding-top: 52px;
+}
+
+:root {
+    --bgBody: #f5f5f5;
+    --bodyFontColor: #4e4e4e;
+    --fontColor: #1e1e1e;
+    --whiteColor: #FFF;
+    --primaryColor: #0d6efd;
+}
+
+body {
+    background-color: var(--bgBody);
+    color: var(--bodyFontColor);
+}
+
+/*! ===========> Common Styles <=========== */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--fontColor);
+}
+
+a {
+    text-decoration: none;
+    color: var(--bodyFontColor);
+}
+
+li {
+    list-style-type: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button {
+    border: 0;
+    cursor: pointer;
+}
+
+.small-title {
+    color: var(--fontColor);
+    font-size: 17.6px;
+    font-weight: 600;
+    line-height: 26.4px;
+}
+
+.section-title {
+    h3 {
+        font-size: 48px;
+        line-height: 57.6px;
+        font-weight: 700;
+        margin-bottom: 8px;
+    }
+    p {
+        position: relative;
+        &::after {
+            content: "";
+            position: absolute;
+            width: 40px;
+            height: 4.5px;
+            bottom: -100%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-color: var(--primaryColor);
+        }
+    }
+}
+
+.fixed-arrow {
+    width: 40px;
+    height: 40px;
+    bottom: 20px;
+    right: 20px;
+    background-color: var(--primaryColor);
+    z-index: 111;
+}
+
+/*^ ===========> Navbar Section Start <=========== */
+.navbar {
+    background-color: rgba(0, 0, 0, 0.9);
+}
+
+.navbar .h1 {
+    font-size: 28px;
+    line-height: 33.6px;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.navbar .navbar-toggler:focus {
+    box-shadow: unset;
+}
+
+.offcanvas {
+    background: rgba(78, 78, 78, 0.9);
+}
+
+.navbar .navbar-nav .nav-item a:hover {
+    color: var(--primaryColor);
+    transition: all 0.5s;
+}
+
+.navbar .navbar-nav .nav-link.active {
+    --bs-navbar-active-color: var(--primaryColor);
+}
+
+.navbar .navbar-nav .nav-link.show {
+    --bs-navbar-active-color: var(--primaryColor);
+}
+
+.navbar .navbar-nav .dropdown ul {
+    box-shadow: 0px 0px 30px rgba(127, 137, 161, 0.25);
+    border-radius: unset;
+}
+
+.navbar .navbar-nav .deep-dropdown:hover .deep-dropdown-menu {
+    display: block;
+}
+/*^ ===========> Navbar Section End <=========== */
+
+/*? ===========> Header Section Start <=========== */
+.home-section {
+    background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url('../Images/hero-bg.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+.home-section .home-content h1 {
+    font-size: 48px;
+    line-height: 57.6px;
+    font-weight: 600;
+}
+
+.home-section .home-content p::after {
+    content: "";
+    animation-name: typing;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+@keyframes typing {
+    0% {
+        content: "|";
+    }
+
+    1% {
+        content: "D|";
+    }
+
+    2% {
+        content: "De|";
+    }
+
+    3% {
+        content: "Dev|";
+    }
+
+    4% {
+        content: "Deve|";
+    }
+
+    5% {
+        content: "Devel|";
+    }
+
+    6% {
+        content: "Develo|";
+    }
+
+    7% {
+        content: "Develop|";
+    }
+
+    8% {
+        content: "Develope|";
+    }
+
+    9% {
+        content: "Developer|";
+    }
+
+    10% {
+        content: "Developer|";
+    }
+
+    11% {
+        content: "Developer|";
+    }
+
+    12% {
+        content: "Developer|";
+    }
+
+    13% {
+        content: "Developer|";
+    }
+
+    14% {
+        content: "Developer|";
+    }
+
+    15% {
+        content: "Developer|";
+    }
+
+    16% {
+        content: "Develope|";
+    }
+
+    17% {
+        content: "Develop|";
+    }
+
+    18% {
+        content: "Develo|";
+    }
+
+    19% {
+        content: "Devel|";
+    }
+
+    20% {
+        content: "Deve|";
+    }
+
+    21% {
+        content: "Dev|";
+    }
+
+    22% {
+        content: "De|";
+    }
+
+    23% {
+        content: "D|";
+    }
+
+    24% {
+        content: "De|";
+    }
+
+    25% {
+        content: "Des|";
+    }
+
+    26% {
+        content: "Desi|";
+    }
+
+    27% {
+        content: "Desig|";
+    }
+
+    28% {
+        content: "Design|";
+    }
+
+    29% {
+        content: "Designe|";
+    }
+
+    30% {
+        content: "Designer|";
+    }
+
+    31% {
+        content: "Designer|";
+    }
+
+    32% {
+        content: "Designer|";
+    }
+
+    33% {
+        content: "Designer|";
+    }
+
+    34% {
+        content: "Designer|";
+    }
+
+    35% {
+        content: "Designer|";
+    }
+
+    36% {
+        content: "Designer|";
+    }
+
+    37% {
+        content: "Designe|";
+    }
+
+    38% {
+        content: "Design|";
+    }
+
+    39% {
+        content: "Desig|";
+    }
+
+    40% {
+        content: "Desi|";
+    }
+
+    41% {
+        content: "Des|";
+    }
+
+    42% {
+        content: "De|";
+    }
+
+    43% {
+        content: "D|";
+    }
+
+    44% {
+        content: "|";
+    }
+
+    45% {
+        content: "P|";
+    }
+
+    46% {
+        content: "Ph|";
+    }
+
+    47% {
+        content: "Pho|";
+    }
+
+    48% {
+        content: "Phot|";
+    }
+
+    49% {
+        content: "Photo|";
+    }
+
+    50% {
+        content: "Photog|";
+    }
+
+    51% {
+        content: "Photogr|";
+    }
+
+    52% {
+        content: "Photogra|";
+    }
+
+    53% {
+        content: "Photograp|";
+    }
+
+    54% {
+        content: "Photograph|";
+    }
+
+    55% {
+        content: "Photographe|";
+    }
+
+    56% {
+        content: "Photographer|";
+    }
+
+    57% {
+        content: "Photographer|";
+    }
+
+    58% {
+        content: "Photographer|";
+    }
+
+    59% {
+        content: "Photographer|";
+    }
+
+    60% {
+        content: "Photographer|";
+    }
+
+    61% {
+        content: "Photographer|";
+    }
+
+    62% {
+        content: "Photographer|";
+    }
+
+    63% {
+        content: "Photographe|";
+    }
+
+    64% {
+        content: "Photograph|";
+    }
+
+    65% {
+        content: "Photograp|";
+    }
+
+    66% {
+        content: "Photogra|";
+    }
+
+    67% {
+        content: "Photogr|";
+    }
+
+    68% {
+        content: "Photog|";
+    }
+
+    69% {
+        content: "Photo|";
+    }
+
+    70% {
+        content: "Phot|";
+    }
+
+    71% {
+        content: "Pho|";
+    }
+
+    72% {
+        content: "Ph|";
+    }
+
+    73% {
+        content: "P|";
+    }
+
+    74% {
+        content: "|";
+    }
+
+    75% {
+        content: "F|";
+    }
+
+    76% {
+        content: "Fr|";
+    }
+
+    77% {
+        content: "Fre|";
+    }
+
+    78% {
+        content: "Free|";
+    }
+
+    79% {
+        content: "Freel|";
+    }
+
+    80% {
+        content: "Freela|";
+    }
+
+    81% {
+        content: "Freelan|";
+    }
+
+    82% {
+        content: "Freelanc|";
+    }
+
+    83% {
+        content: "Freelance|";
+    }
+
+    84% {
+        content: "Freelancer|";
+    }
+
+    85% {
+        content: "Freelancer|";
+    }
+
+    86% {
+        content: "Freelancer|";
+    }
+
+    87% {
+        content: "Freelancer|";
+    }
+
+    88% {
+        content: "Freelancer|";
+    }
+
+    89% {
+        content: "Freelancer|";
+    }
+
+    90% {
+        content: "Freelancer|";
+    }
+
+    91% {
+        content: "Freelance|";
+    }
+
+    92% {
+        content: "Freelanc|";
+    }
+
+    93% {
+        content: "Freelan|";
+    }
+
+    94% {
+        content: "Freela|";
+    }
+
+    95% {
+        content: "Freel|";
+    }
+
+    96% {
+        content: "Free|";
+    }
+
+    97% {
+        content: "Fre|";
+    }
+
+    98% {
+        content: "Fr|";
+    }
+
+    99% {
+        content: "F|";
+    }
+
+    100% {
+        content: "|";
+    }
+}
+/*? ===========> Header Section End <=========== */
+
+/*^ ===========> About Section Start <=========== */
+.about-section {
+    padding-top: 64px;
+}
+
+.about-section .all-about-content {
+    padding: 64px 20px;
+    margin-bottom: 48px;
+    box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.06), 0 2px 5px 0 rgba(0, 0, 0, 0.2);
+}
+
+.about-section .about-left-section span {
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--bodyFontColor);
+    line-height: 24px;
+}
+
+.about-section .about-left-section .progress-item .progress {
+    border-radius: unset;
+    --bs-progress-height: 0.7rem;
+}
+
+.about-section .about-right-section h5 {
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 38.4px;
+    margin-bottom: 8px;
+    width: fit-content;
+    position: relative;
+}
+
+.about-section .about-right-section h5::after {
+    content: "";
+    position: absolute;
+    width: 70%;
+    height: 3px;
+    bottom: -10px;
+    left: 0;
+    background-color: var(--primaryColor);
+}
+/*^ ===========> About Section End <=========== */
+
+/*? ===========> Services Section Start <=========== */
+.services-section {
+    padding-top: 48px;
+}
+
+.services-section .container > .row {
+    margin-top: 5rem;
+}
+.services-section .services-card-inner {
+    box-shadow: 0 13px 8px -10px rgba(0, 0, 0, 0.1);
+    padding: 2.5rem 1.3rem;
+    border-radius: 1rem;
+    margin-bottom: 3rem;
+}
+
+.services-section .services-card-inner h2 {
+    font-size: 22.4px;
+    line-height: 26.88px;
+    font-weight: 500;
+    padding-block: 6.4px;
+}
+
+.services-section .services-card-inner .icon-circle {
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    border: 10px solid var(--primaryColor);
+    margin-bottom: 1rem;
+    font-size: 2rem;
+    line-height: 1.55;
+    color: #1e1e1e;
+    transition: all 0.5s ease;
+}
+
+.services-section .services-card-inner:hover .icon-circle {
+    background-color: var(--primaryColor);
+    border-color: #CDE1F8;
+    color: var(--whiteColor);
+}
+/*? ===========> Services Section End <=========== */
+
+/*^ ===========> Counter Section Start <=========== */
+.counter-section {
+    background-image: linear-gradient(rgba(0, 120, 255, 0.7),rgba(0, 120, 255, 0.7)), url('../Images/counters-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    padding-block: 128px;
+}
+
+.counter-section .counter-inner .icon-outline {
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    border: 10px solid #CDE1F8;
+    font-size: 1.5rem;
+    line-height: 1.55;
+}
+/*^ ===========> Counter Section End <=========== */
+
+/*? ===========> Work Section Start <=========== */
+.work-section {
+    padding-top: 64px;
+}
+
+.work-section .container > .row {
+    margin-top: 3rem;
+}
+
+.work-section .card {
+    border-radius: unset;
+    box-shadow: 0 13px 8px -10px rgba(0, 0, 0, 0.1);
+}
+
+.work-section .card img {
+    border-radius: unset;
+    transition: all 0.8s;
+}
+
+.work-section .card:hover img {
+    scale: 1.3;
+}
+
+.work-section .card .card-body {
+    padding: 2rem 3% 1rem 4%;
+}
+
+.work-section .card .card-title {
+    color: var(--fontColor);
+    font-size: 19.2px;
+    line-height: 23.04px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.work-section .card .card-text {
+    color: var(--bodyFontColor);
+    font-size: 12.8px;
+    line-height: 19.2px;
+    font-weight: 400;
+}
+
+.work-section .card .card-text span {
+    color: #0078FF;
+}
+
+.work-section .card .plus-icon {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 3px solid #0078FF;
+    font-size: 1.5rem;
+    line-height: 1.55;
+    color: #0078FF;
+    cursor: pointer;
+}
+/*? ===========> Work Section End <=========== */
+
+/*^ ===========> Slider Section Start <=========== */
+.slider-section {
+    background-image: linear-gradient(rgba(0, 120, 255, 0.7),rgba(0, 120, 255,0.7)), url('../Images/overlay-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    padding-block: 128px;
+}
+
+.slider-section .carousel-item-content h5 {
+    font-size: 22.4px;
+    line-height: 33.6px;
+    font-weight: 600;
+}
+
+.slider-section .carousel-item-content p {
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: 300;
+    max-width: 900px;
+    text-align: center;
+}
+
+.slider-section .carousel-indicators button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+/*^ ===========> Slider Section End <=========== */
+
+/*? ===========> Blog Section Start <=========== */
+.blog-section {
+    padding-top: 64px;
+}
+
+.blog-section .container > .row {
+    margin-top: 3rem;
+}
+
+.blog-section .card {
+    border-top-right-radius: unset;
+    border-top-left-radius: unset;
+}
+
+.blog-section .card img {
+    border-radius: unset;
+    cursor: pointer;
+}
+
+.blog-section .card-body a{
+    background-color: #0078FF;
+    color: var(--whiteColor);
+    font-size: 11.2px;
+    line-height: 13.44px;
+    letter-spacing: 0.1px;
+    font-weight: 500;
+    padding: 7px 15px;
+    border-radius: 4px;
+    cursor: default;
+}
+
+.blog-section .card-body .card-title {
+    color: #212529;
+    font-size: 20.8px;
+    font-weight: 500;
+    line-height: 24.96px;
+    transition: all 0.8s;
+    cursor: pointer;
+}
+
+.blog-section .card-body .card-title:hover {
+    color: #0078FF;
+}
+
+.blog-section .card-body .card-text {
+    color: var(--bodyFontColor);
+}
+
+.blog-section .card-footer .card-footer-name img {
+    width: 32px;
+    height: 32px;
+}
+
+.blog-section .card-footer .card-footer-name span {
+    color: var(--fontColor);
+    transition: all 0.8s;
+    cursor: pointer;
+}
+
+.blog-section .card-footer .card-footer-name:hover span {
+    color: #0078FF;
+}
+
+.blog-section .card-footer .card-footer-time span {
+    color: var(--bodyFontColor);
+}
+/*? ===========> Blog Section End <=========== */
+
+/*^ ===========> Contact Section Start <=========== */
+.contact-section {
+    background-image: linear-gradient(rgba(0, 120, 255, 0.7),rgba(0, 120, 255,0.7)), url('../Images/overlay-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 13px 8px -10px rgba(0, 0, 0, 0.1);
+    padding: 64px 0 48px 0;
+}
+
+.contact-section .contact-conetnt {
+    padding: 48px 20px;
+    box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.06), 0 2px 5px 0 rgba(0, 0, 0, 0.2);
+}
+
+.contact-section h5 {
+    font-size: 32px;
+    line-height: 38.4px;
+    margin-bottom: 8px;
+    font-weight: 500;
+    position: relative;
+}
+
+.contact-section  h5::after {
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 3.5px;
+    bottom: -30%;
+    left: 0%;
+    background-color: var(--primaryColor);
+}
+
+.contact-section .send-message form {
+    margin-top: 48px;
+}
+
+.contact-section .send-message form input,
+.contact-section .send-message form textarea {
+    border-radius: unset;
+}
+
+.contact-section .send-message form button {
+    width: fit-content;
+    font-size: 19.2px;
+    line-height: 28.8px;
+    padding: 10px 24px;
+    background-color: #0078ff;
+    border-radius: 5rem;
+    transition: all 0.4s;
+}
+
+.contact-section .send-message form button:hover {
+    box-shadow: 0 0 0 4px #cde1f8;
+    background-color: #3393ff;
+}
+
+.contact-section .get-touch p {
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: 300;
+    margin-top: 48px;
+    margin-bottom: 16px;
+}
+
+.contact-section .get-touch .contact-info i {
+    color: #0078FF;
+}
+
+.contact-section .get-touch .social-icons span {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    border: 3px solid #0078FF;
+    font-size: 1.5rem;
+    line-height: 1.55;
+    color: var(--fontColor);
+    cursor: pointer;
+    transition: all 0.5s;
+}
+
+.contact-section .get-touch .social-icons span:hover {
+    border-color:  #cde1f8;
+    color: var(--whiteColor);
+    background-color: #0078FF;
+}
+/*^ ===========> Contact Section End <=========== */
+
+/*? ===========> Footer Section Start <=========== */
+.footer-section {
+    background-color: #0062D3;
+    padding-block: 25px;
+}
+/*? ===========> Footer Section End <=========== */
+
+
